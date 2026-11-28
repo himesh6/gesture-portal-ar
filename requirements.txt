@@ -1,0 +1,4 @@
+# Compatible with the Python 3.13 installation detected on Windows
+mediapipe==0.10.35
+opencv-python>=4.10,<5
+numpy>=1.26,<2.1
